@@ -82,7 +82,7 @@ public class DaexWalletApiTest {
 以下列出了钱包API的SDK接口信息，更详细的信息请到`DAEX钱包API文档`里查看：
 
 | SDK api | 描述 | request entity | response entity |
-| :------: | :------: | :------: | :------: |
+| :------: | :------ | :------: | :------: |
 |  balanceStatistical | 余额统计 | BalanceRequest | BaseResponse.BalancesResponse |
 | walletAddress | 创建钱包地址 | WalletAddressRequest | BaseResponse.WalletAddressResponse |
 | transaction | 查询交易 | TransactionRequest | BaseResponse.TransactionResponse |
