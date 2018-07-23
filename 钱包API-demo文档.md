@@ -1,6 +1,8 @@
 # 环境相关信息
 
 * JDK：8及8以上
+* Maven
+* git
 * URL：https://www.daex.pro/api
 * DAEX钱包API文档地址：https://www.daex.pro/doc/
 * API管理地址：https://www.daex.pro/view/creatAPI
@@ -19,7 +21,29 @@
 
 # SDK使用步骤
 
-* 1.在项目中引入SDK的jar包
+* 1.下载`daex-java-sdk-core`和`daex-wallet-api-sdk`
+
+command:
+```
+git clone https://github.com/DAEX-BLOCKCHAIN/daex-java-sdk-core.git
+git clone https://github.com/DAEX-BLOCKCHAIN/daex-wallet-api-sdk.git
+```
+
+* 2.进入`daex-java-sdk-core`文件夹，将`daex-java-sdk-core`打入本地maven仓库
+
+command:
+```
+mvn clean install
+```
+
+* 3.进入`daex-wallet-api-sdk`文件夹，将`daex-wallet-api-sdk`打入本地maven仓库
+
+command:
+```
+mvn clean install
+```
+
+* 4.在项目中引入SDK的jar包
 
 ```xml
 <dependency>  
@@ -29,7 +53,7 @@
 </dependency>
 ```
 
-* 2.在classpath（一般在resources文件夹下）中创建配置文件`sdk_config.properties`，并且写入以下配置
+* 5.在classpath（一般在resources文件夹下）中创建配置文件`sdk_config.properties`，并且写入以下配置
 
 sdk_config.properties：
 ```
@@ -50,7 +74,7 @@ hmac.id=61b8860a-b660-4070-bb0b-408b062e3b00
 hmac.secret=asdffghdfhrfhfhsdfadsfasfd
 ```
 
-* 3.SDK使用用例
+* 6.SDK使用用例
 
 ```java
 public class DaexWalletApiTest {
