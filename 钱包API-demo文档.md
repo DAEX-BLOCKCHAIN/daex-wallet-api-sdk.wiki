@@ -12,7 +12,7 @@
 * 申请API服务
 
 1. 进入API管理页面，根据不同交易类型，填写API备注、绑定IP和回调地址（[回调地址文档](#回调地址)），完成验证后，创建API
-![image](https://github.com/DAEX-BLOCKCHAIN/daex-wallet-api-sdk/blob/master/1532170108867.jpg)
+![image](https://github.com/DAEX-BLOCKCHAIN/daex-wallet-api-sdk/blob/master/WX20180723-235525%402x.png)
 
 2.创建成功后显示有关API详情
 ![image](https://github.com/DAEX-BLOCKCHAIN/daex-wallet-api-sdk/blob/master/image.png)
