@@ -3,7 +3,7 @@
 * JDK：8及8以上
 * Maven
 * git
-* URL：https://www.daex.pro/api
+* URL：https://api.daex.pro/api
 * DAEX钱包API文档地址：https://www.daex.pro/doc/
 * API管理地址：https://www.daex.pro/view/creatAPI
 
