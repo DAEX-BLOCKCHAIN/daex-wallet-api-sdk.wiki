@@ -6,6 +6,7 @@
 * URL：`https://api.daex.pro/api`
 * DAEX钱包API文档地址：https://www.daex.pro/doc/
 * API管理地址：https://www.daex.pro/view/creatAPI
+* OpenSSL工具生成RSA公私钥对：https://github.com/DAEX-BLOCKCHAIN/daex-wallet-api-sdk/wiki/OpenSSL%E5%B7%A5%E5%85%B7%E7%94%9F%E6%88%90%E5%85%AC%E7%A7%81%E9%92%A5%E5%AF%B9
 
 # 入门指引
 
