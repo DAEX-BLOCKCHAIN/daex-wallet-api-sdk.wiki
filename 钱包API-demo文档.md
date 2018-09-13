@@ -20,7 +20,7 @@
 2. 解压文件，点击`rsa_key_generate_tool.command`（MAC）或者`rsa_key_generate_tool.bat`（WIN），出现以下界面：
 ![image](https://github.com/DAEX-BLOCKCHAIN/daex-wallet-api-sdk/blob/master/RSA_tool.png)
 
-3. 点击`生成公私钥对`按钮，生成公私钥对
+3. 点击`生成公私钥对`按钮，生成公私钥对（也可以[通过OpenSSL生成RSA公私钥对](https://github.com/DAEX-BLOCKCHAIN/daex-wallet-api-sdk/wiki/OpenSSL%E5%B7%A5%E5%85%B7%E7%94%9F%E6%88%90%E5%85%AC%E7%A7%81%E9%92%A5%E5%AF%B9)）
 ![image](https://github.com/DAEX-BLOCKCHAIN/daex-wallet-api-sdk/blob/master/RSA_generated.png)
 
 4. 记下你的公私钥对信息，该信息用于API调用等操作
