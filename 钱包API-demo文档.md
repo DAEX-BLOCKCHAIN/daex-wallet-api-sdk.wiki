@@ -9,10 +9,27 @@
 
 # 入门指引
 
+* 获取RSA公私钥对
+
+1. 根据操作系统下载对应的`RSA公私钥对生成工具`，以下是链接：
+
+    [RSA公私钥对生成工具MAC版](https://www.daex.io/official/web/download/tool/DAEX_RSA_generate_tool_mac.zip)
+
+    [RSA公私钥对生成工具WIN版](https://www.daex.io/official/web/download/tool/DAEX_RSA_generate_tool_win.zip)
+
+2. 解压文件，点击`rsa_key_generate_tool.command`（MAC）或者`rsa_key_generate_tool.bat`（WIN），出现以下界面：
+![image](https://github.com/DAEX-BLOCKCHAIN/daex-wallet-api-sdk/blob/master/RSA_tool.png)
+
+3. 点击`生成公私钥对`按钮，生成公私钥对
+![image](https://github.com/DAEX-BLOCKCHAIN/daex-wallet-api-sdk/blob/master/RSA_generated.png)
+
+4. 记下你的公私钥对信息，该信息用于API调用等操作
+
 * 申请API服务
 
-1. 进入API管理页面，根据不同交易类型，填写API备注、绑定IP和回调地址（[回调地址文档](#回调地址)），完成验证后，创建API
-![image](https://github.com/DAEX-BLOCKCHAIN/daex-wallet-api-sdk/blob/master/WX20180723-235525%402x.png)
+1. 进入API管理页面，根据不同交易类型，填写API备注、绑定IP、公钥和回调地址（[回调地址文档](#回调地址)），完成验证后，创建API
+![image](https://github.com/DAEX-BLOCKCHAIN/daex-wallet-api-sdk/blob/master/api_manager.png)
+上图中`公钥`一栏填写上面生成的`Public Key`。
 
 2. 创建成功后显示有关API详情
 ![image](https://github.com/DAEX-BLOCKCHAIN/daex-wallet-api-sdk/blob/master/image.png)
@@ -57,21 +74,13 @@ mvn clean install
 
 sdk_config.properties：
 ```
-#是否开启token验证
-oauth.token.enabled=true
-#token的请求地址
-oauth.endpoint=https://www.daex.pro/iam/v1/oauth/token
-#该参数为前面申请的API ID
-oauth.client.id=7099b8a8-b6c1-4f38-8051-af3b42267672
-#该参数为前面申请的API KEY
-oauth.client.secret=2HpJtZvsw2rFjktUm9h1NZbcp
+# 开启rsa加密功能
+rsa.enabled=true
+# 该参数为前面申请的API ID
+rsa.id=00f***f8a7
+# 该参数为前面生成的的Private Key
+rsa.privateKey=MIIEvQI***PyCgxLXujCA=
 
-#是否开启hmac加密服务
-hmac.enabled=true
-#该参数为前面申请的API ID
-hmac.id=61b8860a-b660-4070-bb0b-408b062e3b00
-#该参数为前面申请的HMAC KEY
-hmac.secret=asdffghdfhrfhfhsdfadsfasfd
 ```
 
 * 6.SDK使用用例
