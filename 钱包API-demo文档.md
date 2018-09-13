@@ -9,7 +9,7 @@
 
 # 入门指引
 
-* 获取RSA公私钥对
+### 获取RSA公私钥对
 
 1. 根据操作系统下载对应的`RSA公私钥对生成工具`，以下是链接：
 
@@ -25,7 +25,7 @@
 
 4. 记下你的公私钥对信息，该信息用于API调用等操作
 
-* 申请API服务
+### 申请API服务
 
 1. 进入API管理页面，根据不同交易类型，填写API备注、绑定IP、公钥和回调地址（[回调地址文档](#回调地址)），完成验证后，创建API
 ![image](https://github.com/DAEX-BLOCKCHAIN/daex-wallet-api-sdk/blob/master/api_manager.png)
