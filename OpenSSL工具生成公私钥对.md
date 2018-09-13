@@ -33,6 +33,9 @@ MIIEvQIB***ocE0zSTlwzB8=
 ```
 
 6. 去掉`-----BEGIN PRIVATE KEY-----`和`-----END PRIVATE KEY-----`，得到私钥
+```
+MIIEvQIB***ocE0zSTlwzB8=
+```
 
 7. 打开`app_public_key.pem`，看到如下输出
 ```
@@ -42,5 +45,8 @@ MIIBI***jANk+cwVwIDAQAB
 ```
 
 8. 去掉`-----BEGIN PUBLIC KEY-----`和`-----END PUBLIC KEY-----`，得到公钥
+```
+MIIBI***jANk+cwVwIDAQAB
+```
 
 9. 完成api申请，[api申请文档](https://github.com/DAEX-BLOCKCHAIN/daex-wallet-api-sdk/wiki/%E9%92%B1%E5%8C%85API-demo%E6%96%87%E6%A1%A3#%E7%94%B3%E8%AF%B7api%E6%9C%8D%E5%8A%A1)
