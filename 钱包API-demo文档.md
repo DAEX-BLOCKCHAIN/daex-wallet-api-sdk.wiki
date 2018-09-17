@@ -32,10 +32,17 @@
 ![image](https://github.com/DAEX-BLOCKCHAIN/daex-wallet-api-sdk/blob/master/api_manager.png)
 上图中`公钥`一栏填写上面生成的`Public Key`。
 
-2. 创建成功后显示有关API详情
-![image](https://github.com/DAEX-BLOCKCHAIN/daex-wallet-api-sdk/blob/master/image.png)
+2. 创建成功后，点击`设置`按钮
+![image](https://github.com/DAEX-BLOCKCHAIN/daex-wallet-api-sdk/blob/master/api_set.png)
 
-3. 记下您的API详情信息，该信息用于API调用等操作
+3. 进入设置窗口，点击`启用`，启用成功
+![image](https://github.com/DAEX-BLOCKCHAIN/daex-wallet-api-sdk/blob/master/set_start.png)
+
+4. 点击`查看`按钮，进入`API详情`页面
+![image](https://github.com/DAEX-BLOCKCHAIN/daex-wallet-api-sdk/blob/master/look.png)
+![image](https://github.com/DAEX-BLOCKCHAIN/daex-wallet-api-sdk/blob/master/api_descrip.png)
+
+5. 记下您的API详情信息，该信息用于API调用等操作（其他类型api申请流程雷同）
 
 # SDK使用步骤
 
@@ -77,11 +84,20 @@ sdk_config.properties：
 ```
 # 开启rsa加密功能
 rsa.enabled=true
-# 该参数为前面申请的API ID
-rsa.id=00f***f8a7
+# 该参数为前面申请的tAPI ID
+tApi.rsa.id=00f***f8a7
 # 该参数为前面生成的的Private Key
-rsa.privateKey=MIIEvQI***PyCgxLXujCA=
+tApi.rsa.privateKey=MIIEvQI***PyCgxLXujCA=
 
+# 该参数为前面申请的mAPI ID
+mApi.rsa.id=00f***f8a7
+# 该参数为前面生成的的Private Key
+mApi.rsa.privateKey=MIIEvQI***PyCgxLXujCA=
+
+# 该参数为前面申请的tcAPI ID
+tcApi.rsa.id=00f***f8a7
+# 该参数为前面生成的的Private Key
+tcApi.rsa.privateKey=MIIEvQI***PyCgxLXujCA=
 ```
 
 * 6.SDK使用用例
@@ -92,26 +108,35 @@ public class DaexWalletApiTest {
     private final DaexWalletApiClient client = new DaexWalletApiClient(URL);
 
     @Test
-    public void testCreate() {
-        WalletAddressRequest walletAddressRequest = new WalletAddressRequest();
-        walletAddressRequest.setAddressCount(5);
-        walletAddressRequest.setAddressType("1");
-        walletAddressRequest.setAssetCode("DAX");
-        walletAddressRequest.setPayAccount("xxxxxx@daex.io");
-        BaseResponse.WalletAddressResponse walletAddressResponse = client.walletAddress(walletAddressRequest).execute();
-        System.out.println(walletAddressResponse.getMessage());
+    public void testWithdraw() {
+        DrawRequest drawRequest = new DrawRequest();
+        drawRequest.setAccount("yuqingyun@daex.io");
+        drawRequest.setPayPattern(PatternType.SINGLE.pattern());
+        drawRequest.setAssetCode("BTC");
+        drawRequest.setIsdax(FeeType.DAX.type());
+        DrawEntity drawEntity = new DrawEntity();
+        drawEntity.setOutNumber("1111111");
+        drawEntity.setPutAddress("1111111");
+        drawEntity.setPutAmount(new BigDecimal(3));
+        DrawEntity drawEntity2 = new DrawEntity();
+        drawEntity2.setOutNumber("1111112");
+        drawEntity2.setPutAddress("1111112");
+        drawEntity2.setPutAmount(new BigDecimal(4));
+        drawRequest.setDrawData(Arrays.asList(drawEntity, drawEntity2));
+        BaseResponse.DrawResponse drawResponse = client.withdraw(drawRequest).execute();
+        System.out.println(new Gson().toJson(drawResponse));
     }
 }
 ```
-以上的代码以创建钱包地址为列，其他API同它的调用方式一致。
+以上的代码以`提现`为列，其他API同它的调用方式一致。
 
 上述的代码包含以下步骤：
 
 1.创建`DaexWalletApiClient`，需要参数`URL`，这里的`URL`就是文档开始所写的`URL地址`。
 
-2.创建需要传递的参数`WalletAddressRequest`，每个API的传参不相同，在该api中传参entity为`WalletAddressRequest`。
+2.创建需要传递的参数`DrawRequest`，每个API的传参不相同，在该api中传参entity为`DrawRequest`。
 
-3.执行`创建钱包地址`（提示：`execute()`一定要带上）。创建成功之后会返回一个` BaseResponse.WalletAddressResponse`。
+3.执行`创建钱包地址`（提示：`execute()`一定要带上）。创建成功之后会返回一个`BaseResponse.DrawResponse`。
 
 以下列出了钱包API的SDK接口信息，更详细的信息请到`DAEX钱包API文档`里查看：
 
@@ -122,8 +147,8 @@ public class DaexWalletApiTest {
 | transaction | 查询交易 | TransactionRequest | BaseResponse.TransactionResponse |
 | transactions | 查询交易清单 | TransactionRequest | BaseResponse.TransactionsResponse |
 | transfer | 转账 | TransferRequest | BaseResponse.TransferResponse |
-| withdraw | 提现 | WithdrawRequest | BaseResponse.WithdrawResponse |
-| withdrawConfirm | 提现确认 | WithdrawRequest | BaseResponse.WithdrawResponse |
+| withdraw | 提现 | DrawRequest | BaseResponse.DrawResponse |
+| withdrawConfirm | 提现确认 | DrawConfirmRequest | BaseResponse.DrawConfirmResponse |
 
 # 回调地址
 
