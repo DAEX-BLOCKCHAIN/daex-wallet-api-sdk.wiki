@@ -35,7 +35,7 @@
 2. 创建成功后，点击`设置`按钮
 ![image](https://github.com/DAEX-BLOCKCHAIN/daex-wallet-api-sdk/blob/master/api_set.png)
 
-3. 进入设置窗口，点击`启用`，启用成功
+3. 进入设置窗口，点击`启用`，点击`确定`，启用成功
 ![image](https://github.com/DAEX-BLOCKCHAIN/daex-wallet-api-sdk/blob/master/set_start.png)
 
 4. 点击`查看`按钮，进入`API详情`页面
