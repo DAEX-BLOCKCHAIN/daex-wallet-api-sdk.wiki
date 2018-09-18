@@ -24,7 +24,7 @@
 3. 点击`生成公私钥对`按钮，生成公私钥对（也可以[通过OpenSSL生成RSA公私钥对](https://github.com/DAEX-BLOCKCHAIN/daex-wallet-api-sdk/wiki/OpenSSL%E5%B7%A5%E5%85%B7%E7%94%9F%E6%88%90%E5%85%AC%E7%A7%81%E9%92%A5%E5%AF%B9)）
 ![image](https://github.com/DAEX-BLOCKCHAIN/daex-wallet-api-sdk/blob/master/RSA_generated.png)
 
-4. 记下你的公私钥对信息，该信息用于API调用等操作
+4. 妥善保管您的公私钥对信息（切勿外泄），该信息用于合法的API调用等操作
 
 ### 申请API服务
 
@@ -42,7 +42,9 @@
 ![image](https://github.com/DAEX-BLOCKCHAIN/daex-wallet-api-sdk/blob/master/look.png)
 ![image](https://github.com/DAEX-BLOCKCHAIN/daex-wallet-api-sdk/blob/master/api_descrip.png)
 
-5. 记下您的API详情信息，该信息用于API调用等操作（其他类型api申请流程雷同）
+5. 查看或核对您创建的API详情信息
+
+6. 不同类型的API创建过程相仿
 
 # SDK使用步骤
 
@@ -182,9 +184,9 @@ form body:
 | :----: | :----: | :----: |
 | internalOrderNumber | String | 交易流水号 |
 | externalOrderNumber | String | 外部流水号 |
-| txType | String | 交易类型<table><tr><th>交易类型</th><th>描述</th></tr><tr><td>01</td><td>转账</td></tr><tr><td>02</td><td>提现</td></tr><tr><td>03</td><td>充值</td></tr></table> |
+| txType | String | 交易类型<table><tr><th>交易类型</th><th>描述</th></tr><tr><td>01</td><td>充值</td></tr><tr><td>02</td><td>提现</td></tr><tr><td>03</td><td>转账</td></tr></table> |
 | token | String | 资产缩写 （如：BTC）|
-| txResult | String | 交易结果<table><tr><th>交易结果</th><th>描述</th></tr><tr><td>01</td><td>交易成功</td></tr><tr><td>02</td><td>交易失败</td></tr><tr><td>03</td><td>提现待处理</td></tr><tr><td>04</td><td>转账失败</td></tr></table> |
+| txResult | String | 交易结果<table><tr><th>交易结果</th><th>描述</th></tr><tr><td>01</td><td>交易完成</td></tr><tr><td>02</td><td>交易待处理</td></tr><tr><td>03</td><td>交易失败</td></tr><tr><td>04</td><td>交易撤销</td></tr><tr><td>05</td><td>交易申请待确认</td></tr></table> |
 | txCompletionTimestamp | String | 交易完成时间戳 |
 
 response:`HTTP/1.1 200 OK`
