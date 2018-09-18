@@ -174,7 +174,9 @@ header param:
 
 path param:无
 
-request body:
+request body:无
+
+form body:
 
 | name | type | description |
 | :----: | :----: | :----: |
