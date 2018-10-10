@@ -189,6 +189,7 @@ form body:
 | txResult | String | 交易结果<table><tr><th>交易结果</th><th>描述</th></tr><tr><td>01</td><td>交易完成</td></tr><tr><td>02</td><td>交易待处理</td></tr><tr><td>03</td><td>交易失败</td></tr><tr><td>04</td><td>交易撤销</td></tr><tr><td>05</td><td>交易申请待确认</td></tr></table> |
 | txCompletionTimestamp | String | 交易完成时间戳 |
 | txRemark | String | 交易备注，错误信息 |
+| memo | String | memo |
 
 response:`HTTP/1.1 200 OK`
 
