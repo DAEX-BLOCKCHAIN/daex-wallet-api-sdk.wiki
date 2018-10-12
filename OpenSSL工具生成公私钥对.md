@@ -49,4 +49,4 @@ MIIBI***jANk+cwVwIDAQAB
 MIIBI***jANk+cwVwIDAQAB
 ```
 
-9. 完成api申请，[api申请文档](https://github.com/DAEX-BLOCKCHAIN/daex-wallet-api-sdk/wiki/%E9%92%B1%E5%8C%85API-demo%E6%96%87%E6%A1%A3#%E7%94%B3%E8%AF%B7api%E6%9C%8D%E5%8A%A1)
+9. 完成api申请，[api申请文档](https://github.com/DAEX-BLOCKCHAIN/daex-wallet-api-sdk/wiki/DAEX-Wallet-API-Demo#%E7%94%B3%E8%AF%B7api%E6%9C%8D%E5%8A%A1)
