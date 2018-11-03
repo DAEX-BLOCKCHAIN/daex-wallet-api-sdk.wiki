@@ -192,6 +192,6 @@ form body:
 | memo | String | memo |
 | nounce | String | 提现预留信息 |
 
-response:`HTTP/1.1 200 OK`
+response:`HTTP/1.1 200 OK`（response code为200，则不会进行重试。response code不为200，则会进行重试）
 
 
