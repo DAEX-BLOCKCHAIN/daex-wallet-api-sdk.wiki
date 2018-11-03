@@ -190,6 +190,7 @@ form body:
 | txCompletionTimestamp | String | 交易完成时间戳 |
 | txRemark | String | 交易备注，错误信息 |
 | memo | String | memo |
+| nounce | String | 提现预留信息 |
 
 response:`HTTP/1.1 200 OK`
 
