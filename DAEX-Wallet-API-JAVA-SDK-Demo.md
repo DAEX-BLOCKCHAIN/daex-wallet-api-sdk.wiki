@@ -5,7 +5,7 @@
 * git
 * URL：`https://api.daex.pro/api`(若出现访问不了的情况，请科学上网)
 * DAEX钱包API文档地址：https://www.daex.pro/doc/
-* Wallet Api Apply Document：https://github.com/DAEX-BLOCKCHAIN/daex-wallet-api-sdk/wiki/Wallet-Api-Apply-Document
+* DAEX Wallet API Apply Document：https://github.com/DAEX-BLOCKCHAIN/daex-wallet-api-sdk/wiki/DAEX-Wallet-API-Apply-Document
 
 # SDK使用步骤
 
@@ -47,19 +47,19 @@ sdk_config.properties：
 ```
 # 开启rsa加密功能
 rsa.enabled=true
-# 该参数为Wallet Api Apply Document中申请的tAPI ID
+# 该参数为DAEX Wallet API Apply Document中申请的tAPI ID
 tApi.rsa.id=00f***f8a7
-# 该参数为Wallet Api Apply Document中生成的的Private Key
+# 该参数为DAEX Wallet API Apply Document中生成的的Private Key
 tApi.rsa.privateKey=MIIEvQI***PyCgxLXujCA=
 
-# 该参数为Wallet Api Apply Document中申请的mAPI ID
+# 该参数为DAEX Wallet API Apply Document中申请的mAPI ID
 mApi.rsa.id=00f***f8a7
-# 该参数为Wallet Api Apply Document中生成的Private Key
+# 该参数为DAEX Wallet API Apply Document中生成的Private Key
 mApi.rsa.privateKey=MIIEvQI***PyCgxLXujCA=
 
-# 该参数为Wallet Api Apply Document中申请的tcAPI ID
+# 该参数为DAEX Wallet API Apply Document中申请的tcAPI ID
 tcApi.rsa.id=00f***f8a7
-# 该参数为Wallet Api Apply Document中生成的的Private Key
+# 该参数为DAEX Wallet API Apply Document中生成的的Private Key
 tcApi.rsa.privateKey=MIIEvQI***PyCgxLXujCA=
 ```
 
