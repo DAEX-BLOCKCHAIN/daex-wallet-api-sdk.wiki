@@ -8,7 +8,7 @@
 ## 生成签名串的格式
 格式：
 ```
-apiId:signature
+apiId:signature（请求头X-Authorization-Sign的值）
 ```
 `apiId`为Wallet Api Apply Document中申请的apiId，`signature`为对传输数据加签获得的字符串。
 
@@ -20,7 +20,7 @@ apiId:signature
 
 ## 获取`signature`
 
-#### 1. 获取`nonce`
+#### 1. 获取`nonce`（请求头X-Authorization-Nonce的值）
 
 `nonce`为一个随机生成的字符串，建议使用`uuid`的生成策略生成`nonce`值。
 
@@ -29,7 +29,7 @@ apiId:signature
 57257eb2-e5d9-418c-83b1-8191fe7f462b
 ```
 
-#### 2. 获取`timestamp`
+#### 2. 获取`timestamp`（请求头X-Authorization-Timestamp的值）
 
 `timestamp`为当前时间戳，精确到秒。
 
