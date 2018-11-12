@@ -1,9 +1,5 @@
 # 环境相关信息
 
-* JDK：8及8以上
-* Maven
-* git
-* URL：`https://api.daex.pro/api`(若出现访问不了的情况，请科学上网)
 * DAEX钱包API文档地址：https://www.daex.pro/doc/
 * API管理地址：https://www.daex.pro/view/creatAPI
 * OpenSSL工具生成RSA公私钥对：https://github.com/DAEX-BLOCKCHAIN/daex-wallet-api-sdk/wiki/OpenSSL%E5%B7%A5%E5%85%B7%E7%94%9F%E6%88%90%E5%85%AC%E7%A7%81%E9%92%A5%E5%AF%B9
