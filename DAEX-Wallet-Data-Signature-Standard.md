@@ -89,6 +89,6 @@ nonce|timestamp|path|data
 b909ddaf-***-14ea517eff5a|1542026899|/api/service/walletAddress|{"account":"yu***un@daex.io","assetCode":"bts","addressCount":1,"mode":"01"}
 ```
 
-#### 6. 使用`SHA256withRSA`对`5`中生成的字符串进行签名，并且对签名进行base64编码生成最终的`signature`
+#### 6. 使用`SHA256withRSA`对`5`中生成的字符串进行签名（签名使用的私钥为api申请时填入公钥对应的私钥），并且对签名进行base64编码生成最终的`signature`
 
 
