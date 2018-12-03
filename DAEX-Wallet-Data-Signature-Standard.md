@@ -91,4 +91,18 @@ b909ddaf-***-14ea517eff5a|1542026899|/api/service/walletAddress|{"account":"yu**
 
 #### 6. 使用`SHA256withRSA`对`5`中生成的字符串进行签名（签名使用的私钥为api申请时填入公钥对应的私钥），并且对签名进行base64编码生成最终的`signature`
 
+# 注意事项
 
+* DAEX Wallet中api分为三种类型（tApi、mApi、tcApi），不同的类型可以调用不同的api，因此在调用接口时，请使用对应的apiId进行调用。
+
+api与api类型表：
+
+|api|API类型|
+|:--|:--|
+|/api/service/transfer |tApi |
+|/api/service/putApply |tApi |
+|/api/service/walletAddress |tApi |
+|/api/service/putApplyConfirm |tcApi |
+|/api/service/getBalance |mApi |
+|/api/service/getTransaction |mApi |
+|/api/service/getTransactionList |mApi |
