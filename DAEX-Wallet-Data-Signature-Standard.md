@@ -1,7 +1,7 @@
 # 加签相关信息
 
 * 加签算法：SHA256withRSA
-* Wallet Api Apply Document：https://github.com/DAEX-BLOCKCHAIN/daex-wallet-api-sdk/wiki/Wallet-Api-Apply-Document
+* Wallet Api Apply Document：https://github.com/DAEX-BLOCKCHAIN/daex-wallet-api-sdk/wiki/DAEX-Wallet-API-Apply-Document
 
 # DAEX Data Signature Standard
 
