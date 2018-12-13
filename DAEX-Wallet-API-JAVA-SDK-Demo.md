@@ -153,4 +153,24 @@ form body:
 | memo | String | memo |
 | nounce | String | 提现预留信息 |
 
-response:`HTTP/1.1 200 OK`（response code为200，则不会进行重试。response code不为200，则会进行重试）
+response:
+```json
+HTTP/1.1 200 OK
+{
+    "code": 200,
+    "msg": "xxx",
+    "data": {}
+}
+```
+
+* 以下几种情况会触发回调重试机制：
+
+1. 当response code为40x，50x时
+
+2. 当response code为200时， 业务code为非200
+
+* 以下几种情况不会触发回调重试机制：
+
+1. 当response code为200时， 业务code为200
+
+2. 当response code为10x，20x（x != 0），30x时
