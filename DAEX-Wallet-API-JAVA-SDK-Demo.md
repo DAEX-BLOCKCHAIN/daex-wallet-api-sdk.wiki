@@ -145,13 +145,12 @@ form body:
 | :----: | :----: | :----: |
 | internalOrderNumber | String | 交易流水号 |
 | externalOrderNumber | String | 外部流水号 |
-| txType | String | 交易类型<table><tr><th>交易类型</th><th>描述</th></tr><tr><td>01</td><td>充值</td></tr><tr><td>02</td><td>提现</td></tr><tr><td>03</td><td>转账</td></tr></table> |
+| txType | String | 交易类型<table><tr><th>交易类型</th><th>描述</th></tr><tr><td>1</td><td>充值</td></tr><tr><td>2</td><td>提现</td></tr><tr><td>3</td><td>转账</td></tr></table> |
 | token | String | 资产缩写 （如：BTC）|
 | txResult | String | 交易结果<table><tr><th>交易结果</th><th>描述</th></tr><tr><td>01</td><td>交易完成</td></tr><tr><td>02</td><td>交易待处理</td></tr><tr><td>03</td><td>交易失败</td></tr><tr><td>04</td><td>交易撤销</td></tr><tr><td>05</td><td>交易申请待确认</td></tr></table> |
 | txCompletionTimestamp | String | 交易完成时间戳 |
 | txRemark | String | 交易备注，错误信息 |
-| memo | String | memo |
-| nounce | String | 提现预留信息 |
+| nonce | String | 提现预留信息 |
 
 response:
 ```json
