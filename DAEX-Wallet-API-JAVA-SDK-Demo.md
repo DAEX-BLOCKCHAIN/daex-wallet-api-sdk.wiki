@@ -73,19 +73,27 @@ public class DaexWalletApiTest {
     @Test
     public void testWithdraw() {
         DrawRequest drawRequest = new DrawRequest();
-        drawRequest.setAccount("yuqingyun@daex.io");
+        drawRequest.setAccount("xxxx@daex.io");
         drawRequest.setPayPattern(PatternType.SINGLE.pattern());
-        drawRequest.setAssetCode("BTC");
+        drawRequest.setAssetCode("dax");
         drawRequest.setIsdax(FeeType.DAX.type());
+        
         DrawEntity drawEntity = new DrawEntity();
-        drawEntity.setOutNumber("1111111");
-        drawEntity.setPutAddress("1111111");
-        drawEntity.setPutAmount(new BigDecimal(3));
+        drawEntity.setExternalOrderNumber("6060601");
+        drawEntity.setPutAddress("xxxxx");
+        drawEntity.setPutAmount(new BigDecimal(36));
+        drawEntity.setMemo(null);
+        drawEntity.setPlatformFee(BigDecimal.ZERO);
+        
         DrawEntity drawEntity2 = new DrawEntity();
-        drawEntity2.setOutNumber("1111112");
-        drawEntity2.setPutAddress("1111112");
-        drawEntity2.setPutAmount(new BigDecimal(4));
+        drawEntity2.setExternalOrderNumber("6060602");
+        drawEntity2.setPutAddress("xxxxx");
+        drawEntity2.setPutAmount(new BigDecimal(36));
+        drawEntity2.setMemo(null);
+        drawEntity2.setPlatformFee(BigDecimal.ZERO);
+
         drawRequest.setDrawData(Arrays.asList(drawEntity, drawEntity2));
+        System.out.println(new Gson().toJsonTree(drawRequest).getAsJsonObject());
         BaseResponse.DrawResponse drawResponse = client.withdraw(drawRequest).execute();
         System.out.println(new Gson().toJson(drawResponse));
     }
