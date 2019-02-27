@@ -67,7 +67,7 @@ tcApi.rsa.privateKey=MIIEvQI***PyCgxLXujCA=
 
 ```java
 public class DaexWalletApiTest {
-    private final static String URL = "https://www.dex.pro/api";
+    private final static String URL = "https://api.daex.pro/api";
     private final DaexWalletApiClient client = new DaexWalletApiClient(URL);
 
     @Test
